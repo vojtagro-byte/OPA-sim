@@ -1,6 +1,6 @@
 
 
-filepath = 'C:/Users/vojtech.grossmann/Downloads/HJ-SHG-D-1W-CAM-1_wo_LBO_150mJ.pgm'
+filepath = 'image.pgm'
 import numpy as np
 import cv2
 import matplotlib.pyplot as plt
